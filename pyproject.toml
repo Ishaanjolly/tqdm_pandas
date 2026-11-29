@@ -31,7 +31,7 @@ write_to = "tqdm_pandas/_version.py"
 branch = "main"
 upload_to_vcs_release = true
 changelog_file = "CHANGELOG.md"
-commit_parser = "angular"
+commit_parser = "conventional"
 logging_use_named_masks = false
 
 [tool.semantic_release.remote]
